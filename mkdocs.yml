@@ -1,0 +1,20 @@
+site_name: Ramblings of a Curious Mind
+
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: 'cyan'
+    accent: 'black'
+
+nav:
+  - Home: index.md
+  - Cardiovascular:
+      - Overview: Cardiovascular.md
+      - Anatomy & Histology: cardiovascular_anatomy.md
+      - Physiology: cardiovascular_physiology.md
+      - Pathology: cardiovascular_pathology.md
+      - Pharmacology: cardiovascular_pharm.md
+      - Diagnostics / Labs / Imaging: cardiovascular_diagnostics.md
+      - Clinical Notes / Patient Care: cardiovascular_clinical.md
+      - Integration / Cases / Application: cardiovascular_integration.md
